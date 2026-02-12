@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Phantom Companion</string>
+    <string name="status_stable">SYSTEM STABLE</string>
+    <string name="status_dizzy">STOP! I\'M DIZZY!</string>
+    <string name="status_smart">SMART MODE: ACTIVATED</string>
+    <string name="status_emergency">SECURITY COMPROMISED!</string>
+
+    <string name="speech_shake">Whoa! Stop shaking me!</string>
+    <string name="speech_smart">I look cool with these glasses, right?</string>
+    <string name="speech_emergency">Get away from me!</string>
+</resources>

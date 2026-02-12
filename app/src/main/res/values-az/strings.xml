@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Phantom Yoldaş</string>
+    <string name="status_stable">SİSTEM STABİLDİR</string>
+    <string name="status_dizzy">DAYAN! BAŞIM GİCƏLLƏNİR!</string>
+    <string name="status_smart">AĞILLI REJİM: AKTİVLƏŞDİ</string>
+    <string name="status_emergency">TƏHLÜKƏSİZLİK POZULDU!</string>
+
+    <string name="speech_shake">Vay! Məni yelləməyi dayandır!</string>
+    <string name="speech_smart">Bu eynəklərlə havalı görünürəm, elə deyil?</string>
+    <string name="speech_emergency">Məndən uzaq dur!</string>
+</resources>
